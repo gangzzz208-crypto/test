@@ -1,0 +1,12 @@
+<!doctype html>
+<html lang="vi"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080f1d"><title>Beast Race Arena — Đua Linh Thú</title>
+<link rel="stylesheet" href="style.css"></head>
+<body><main class="shell">
+<header><div><div class="eyebrow">✦ FANTASY RACING • V1</div><h1>🐉 BEAST RACE <span>ARENA</span></h1><p>20 đấu sĩ • Kỹ năng triệu hồi • Đua đến đích</p></div><div class="top-actions"><button id="start" class="primary">▶ Bắt đầu cuộc đua</button><button id="pause" disabled>⏸ Tạm dừng</button><button id="reset">↻ Chơi lại</button></div></header>
+<div class="stats"><div><small>TRẠNG THÁI</small><strong id="status">SẴN SÀNG</strong></div><div><small>THỜI GIAN</small><strong id="clock">00:00</strong></div><div><small>NHÂN VẬT THEO DÕI</small><strong id="hero">Số 01</strong></div><div><small>XẾP HẠNG</small><strong id="rank">1 / 20</strong></div><div><small>TIẾN ĐỘ</small><strong id="progress">0%</strong></div></div>
+<section class="play"><div class="canvas-wrap"><canvas id="game" width="1280" height="760" aria-label="Đường đua với 20 nhân vật"></canvas><div class="hud"><div class="tag">🏁 ĐÍCH: 2.000 m</div><div class="tag">🎯 Bấm nhân vật để chọn mục tiêu</div></div><div id="announcement" class="announcement" aria-live="polite"></div></div>
+<aside><h2>🏆 BẢNG XẾP HẠNG</h2><p>Chọn tay đua để theo dõi và thi triển phép.</p><div id="leaderboard" class="board"></div><div class="help"><b>Điều khiển</b><div>Phím <kbd>1</kbd>–<kbd>7</kbd>: dùng kỹ năng</div><div><kbd>Space</kbd>: tạm dừng / tiếp tục</div><div>Bot cũng có thể sử dụng kỹ năng.</div></div></aside></section>
+<section class="skills"><div class="section-title"><h2>✨ BẢNG KỸ NĂNG</h2><p>Nhấn vào biểu tượng hoặc sử dụng phím 1–7</p></div><div id="skillbar" class="skillbar"></div></section>
+<footer>Prototype v1 • Canvas VFX • Chơi trực tiếp trên trình duyệt • Không dùng tài nguyên ngoài</footer></main>
+<script src="game.js"></script></body></html>
